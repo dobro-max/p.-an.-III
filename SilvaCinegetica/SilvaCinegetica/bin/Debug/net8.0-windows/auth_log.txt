@@ -1,0 +1,25 @@
+18.06.2025 20:00:11: System.InvalidOperationException: ExecuteReader can only be called when the connection is open.
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader()
+   at SilvaCinegetica.Controller.UtilizatorController.GetByUsername(String username) in C:\Users\dobro\Downloads\SilvaCinegeticaTERMINAT (1)\SilvaCinegeticaNETERMINAT\SilvaCinegeticaNETERMINAT\SilvaCinegetica\SilvaCinegetica\Controller\UtilizatorController.cs:line 66
+   at SilvaCinegetica.FormLogin.btnLogin_Click(Object sender, EventArgs e) in C:\Users\dobro\Downloads\SilvaCinegeticaTERMINAT (1)\SilvaCinegeticaNETERMINAT\SilvaCinegeticaNETERMINAT\SilvaCinegetica\SilvaCinegetica\Views\FormLogin.cs:line 36
+18.06.2025 20:00:13: System.InvalidOperationException: ExecuteReader can only be called when the connection is open.
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader()
+   at SilvaCinegetica.Controller.UtilizatorController.GetByUsername(String username) in C:\Users\dobro\Downloads\SilvaCinegeticaTERMINAT (1)\SilvaCinegeticaNETERMINAT\SilvaCinegeticaNETERMINAT\SilvaCinegetica\SilvaCinegetica\Controller\UtilizatorController.cs:line 66
+   at SilvaCinegetica.FormLogin.btnLogin_Click(Object sender, EventArgs e) in C:\Users\dobro\Downloads\SilvaCinegeticaTERMINAT (1)\SilvaCinegeticaNETERMINAT\SilvaCinegeticaNETERMINAT\SilvaCinegetica\SilvaCinegetica\Views\FormLogin.cs:line 36
+18.06.2025 20:00:19: System.InvalidOperationException: ExecuteReader can only be called when the connection is open.
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader()
+   at SilvaCinegetica.Controller.UtilizatorController.GetByUsername(String username) in C:\Users\dobro\Downloads\SilvaCinegeticaTERMINAT (1)\SilvaCinegeticaNETERMINAT\SilvaCinegeticaNETERMINAT\SilvaCinegetica\SilvaCinegetica\Controller\UtilizatorController.cs:line 66
+   at SilvaCinegetica.FormLogin.btnLogin_Click(Object sender, EventArgs e) in C:\Users\dobro\Downloads\SilvaCinegeticaTERMINAT (1)\SilvaCinegeticaNETERMINAT\SilvaCinegeticaNETERMINAT\SilvaCinegetica\SilvaCinegetica\Views\FormLogin.cs:line 36
+18.06.2025 20:04:37: System.InvalidOperationException: ExecuteReader can only be called when the connection is open.
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader()
+   at SilvaCinegetica.Controller.UtilizatorController.GetByUsername(String username) in C:\Users\dobro\Downloads\SilvaCinegeticaTERMINAT (1)\SilvaCinegeticaNETERMINAT\SilvaCinegeticaNETERMINAT\SilvaCinegetica\SilvaCinegetica\Controller\UtilizatorController.cs:line 66
+   at SilvaCinegetica.FormLogin.btnLogin_Click(Object sender, EventArgs e) in C:\Users\dobro\Downloads\SilvaCinegeticaTERMINAT (1)\SilvaCinegeticaNETERMINAT\SilvaCinegeticaNETERMINAT\SilvaCinegetica\SilvaCinegetica\Views\FormLogin.cs:line 36
+18.06.2025 20:05:07: System.InvalidOperationException: ExecuteReader can only be called when the connection is open.
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader()
+   at SilvaCinegetica.Controller.UtilizatorController.GetByUsername(String username) in C:\Users\dobro\Downloads\SilvaCinegeticaTERMINAT (1)\SilvaCinegeticaNETERMINAT\SilvaCinegeticaNETERMINAT\SilvaCinegetica\SilvaCinegetica\Controller\UtilizatorController.cs:line 66
+   at SilvaCinegetica.FormLogin.btnLogin_Click(Object sender, EventArgs e) in C:\Users\dobro\Downloads\SilvaCinegeticaTERMINAT (1)\SilvaCinegeticaNETERMINAT\SilvaCinegeticaNETERMINAT\SilvaCinegetica\SilvaCinegetica\Views\FormLogin.cs:line 36

@@ -1,0 +1,610 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formsalarii.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formsalarii.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\silvacinegetica\\views\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\controller\\angajatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\controller\\angajatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\model\\angajat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\model\\angajat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\silvacinegetica\\views\\formmainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formmainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\helpers\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\helpers\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\helpers\\securityhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\helpers\\securityhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\controller\\utilizatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\controller\\utilizatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formadauga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formadauga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\silvacinegetica\\views\\formadauga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formadauga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\model\\departament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\model\\departament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\controller\\raportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\controller\\raportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\controller\\promovarecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\controller\\promovarecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\controller\\departamentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\controller\\departamentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\silvacinegetica\\views\\formedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formmainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formmainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formpromovare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formpromovare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\silvacinegetica\\views\\formpromovare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formpromovare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formsalarii.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formsalarii.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\silvacinegetica\\views\\formsalarii.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formsalarii.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formrapoarte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formrapoarte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\silvacinegetica\\views\\formrapoarte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formrapoarte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formrapoarte.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formrapoarte.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\silvacinegetica\\views\\formgestionareutilizatori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formgestionareutilizatori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formmainmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formmainmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\model\\istoricpromovare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\model\\istoricpromovare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\model\\raportangajat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\model\\raportangajat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formgestionareutilizatori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formgestionareutilizatori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formadaugautilizator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formadaugautilizator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\model\\utilizator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\model\\utilizator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\silvacinegetica\\views\\formadaugautilizator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formadaugautilizator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|c:\\users\\dobro\\downloads\\silvacinegetica\\silvacinegeticaterminat (1)\\silvacinegeticaneterminat\\silvacinegeticaneterminat\\silvacinegetica\\silvacinegetica\\views\\formlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABEBBD5B-9692-44B4-9EC5-1C86F49BF6BF}|SilvaCinegetica\\SilvaCinegetica.csproj|solutionrelative:silvacinegetica\\views\\formlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dobro\\AppData\\Local\\Temp\\.vsdbgsrc\\d2cec9095fbcf3b3f678944576cba2f98ac8faf5af5ef805a4f8be5b2a2e5fee\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 107,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AngajatController.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Controller\\AngajatController.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Controller\\AngajatController.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Controller\\AngajatController.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Controller\\AngajatController.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAcwCgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:35:44.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormAdauga.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormAdauga.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormAdauga.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormAdauga.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormAdauga.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:50:25.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormLogin.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormLogin.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormLogin.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowCQAAACdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:22:37.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormLogin.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormLogin.cs [Design]",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T18:07:21.966Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseContext.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\DatabaseContext.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\DatabaseContext.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\DatabaseContext.cs",
+              "RelativeToolTip": "SilvaCinegetica\\DatabaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T09:36:26.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthHelper.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Helpers\\AuthHelper.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Helpers\\AuthHelper.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Helpers\\AuthHelper.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Helpers\\AuthHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T09:36:23.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SecurityHelper.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Helpers\\SecurityHelper.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Helpers\\SecurityHelper.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Helpers\\SecurityHelper.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Helpers\\SecurityHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T12:15:29.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormMainMenu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormMainMenu.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormMainMenu.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormMainMenu.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormMainMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T12:16:04.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormSalarii.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormSalarii.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormSalarii.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormSalarii.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormSalarii.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:41:11.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Angajat.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Model\\Angajat.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Model\\Angajat.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Model\\Angajat.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Model\\Angajat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:26:59.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DepartamentController.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Controller\\DepartamentController.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Controller\\DepartamentController.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Controller\\DepartamentController.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Controller\\DepartamentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:35:42.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UtilizatorController.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Controller\\UtilizatorController.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Controller\\UtilizatorController.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Controller\\UtilizatorController.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Controller\\UtilizatorController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAqwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:35:15.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormAdauga.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormAdauga.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormAdauga.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormAdauga.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormAdauga.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:58:41.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Departament.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Model\\Departament.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Model\\Departament.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Model\\Departament.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Model\\Departament.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T12:14:54.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RaportController.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Controller\\RaportController.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Controller\\RaportController.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Controller\\RaportController.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Controller\\RaportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T15:37:49.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PromovareController.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Controller\\PromovareController.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Controller\\PromovareController.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Controller\\PromovareController.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Controller\\PromovareController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:35:33.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormEdit.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormEdit.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormEdit.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormEdit.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormEdit.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:13:08.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormPromovare.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormPromovare.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormPromovare.cs",
+              "ToolTip": "C:\\Users\\Lab215-St9\\Downloads\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormPromovare.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Lab215-St9\\Downloads\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormPromovare.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T06:14:44.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormSalarii.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormSalarii.Designer.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormSalarii.Designer.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormSalarii.Designer.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormSalarii.Designer.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAawFYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:35:26.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormPromovare.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormPromovare.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormPromovare.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormPromovare.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormPromovare.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T06:26:58.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormMainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormMainMenu.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormMainMenu.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormMainMenu.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormMainMenu.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwEoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T12:16:07.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormEdit.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormEdit.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormEdit.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormEdit.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormEdit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:15:24.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FormSalarii.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormSalarii.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormSalarii.cs",
+              "ToolTip": "C:\\Users\\Lab215-St9\\Downloads\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormSalarii.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Lab215-St9\\Downloads\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormSalarii.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:28:02.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormRapoarte.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormRapoarte.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormRapoarte.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormRapoarte.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormRapoarte.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAiwKYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T16:49:56.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormRapoarte.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormRapoarte.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormRapoarte.cs",
+              "ToolTip": "C:\\Users\\Lab215-St9\\Downloads\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormRapoarte.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Lab215-St9\\Downloads\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormRapoarte.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:28:01.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FormGestionareUtilizatori.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormGestionareUtilizatori.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormGestionareUtilizatori.cs",
+              "ToolTip": "C:\\Users\\Lab215-St9\\Downloads\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormGestionareUtilizatori.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Lab215-St9\\Downloads\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormGestionareUtilizatori.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:13:08.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FormRapoarte.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormRapoarte.Designer.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormRapoarte.Designer.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormRapoarte.Designer.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormRapoarte.Designer.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAawLkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T09:08:25.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FormMainMenu.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormMainMenu.Designer.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormMainMenu.Designer.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormMainMenu.Designer.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormMainMenu.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAawBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T08:47:08.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IstoricPromovare.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Model\\IstoricPromovare.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Model\\IstoricPromovare.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Model\\IstoricPromovare.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Model\\IstoricPromovare.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:28:06.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RaportAngajat.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Model\\RaportAngajat.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Model\\RaportAngajat.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Model\\RaportAngajat.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Model\\RaportAngajat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:28:12.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FormGestionareUtilizatori.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormGestionareUtilizatori.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormGestionareUtilizatori.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormGestionareUtilizatori.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormGestionareUtilizatori.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwv0YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T17:43:36.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FormAdaugaUtilizator.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormAdaugaUtilizator.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormAdaugaUtilizator.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormAdaugaUtilizator.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormAdaugaUtilizator.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T18:05:44.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Utilizator.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Model\\Utilizator.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Model\\Utilizator.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Model\\Utilizator.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Model\\Utilizator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:32:11.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FormAdaugaUtilizator.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormAdaugaUtilizator.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormAdaugaUtilizator.cs",
+              "ToolTip": "C:\\Users\\Lab215-St9\\Downloads\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormAdaugaUtilizator.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Lab215-St9\\Downloads\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormAdaugaUtilizator.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:13:10.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Program.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Program.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Program.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T12:13:58.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FormLogin.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormLogin.Designer.cs",
+              "RelativeDocumentMoniker": "SilvaCinegetica\\Views\\FormLogin.Designer.cs",
+              "ToolTip": "C:\\Users\\dobro\\Downloads\\SilvaCinegetica\\SilvaCinegeticaTERMINAT (1)\\SilvaCinegeticaNETERMINAT\\SilvaCinegeticaNETERMINAT\\SilvaCinegetica\\SilvaCinegetica\\Views\\FormLogin.Designer.cs",
+              "RelativeToolTip": "SilvaCinegetica\\Views\\FormLogin.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAArwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T05:33:54.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dobro\\AppData\\Local\\Temp\\.vsdbgsrc\\d2cec9095fbcf3b3f678944576cba2f98ac8faf5af5ef805a4f8be5b2a2e5fee\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\d2cec9095fbcf3b3f678944576cba2f98ac8faf5af5ef805a4f8be5b2a2e5fee\\Program.cs",
+              "ToolTip": "C:\\Users\\dobro\\AppData\\Local\\Temp\\.vsdbgsrc\\d2cec9095fbcf3b3f678944576cba2f98ac8faf5af5ef805a4f8be5b2a2e5fee\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\d2cec9095fbcf3b3f678944576cba2f98ac8faf5af5ef805a4f8be5b2a2e5fee\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:04:56.077Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
